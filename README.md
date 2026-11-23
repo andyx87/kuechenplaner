@@ -1,5 +1,11 @@
 # Küchenplaner (Arbeitstitel)
 
+[![CI](https://github.com/andyx87/kuechenplaner/actions/workflows/ci.yml/badge.svg)](https://github.com/andyx87/kuechenplaner/actions/workflows/ci.yml)
+
+> **Kurz:** Selbst gehostete Haushalts-App, in der KI Teil des Produkts ist (Vorrat per Foto, Prospekte lesen, Rezepte nach Vorrat und Geräten).
+> **Technik:** FastAPI + Postgres mit Row-Level-Security je Haushalt, React-PWA, MCP-Server mit OAuth 2.1 für Claude und andere Clients, KI-Anbieter austauschbar.
+> **Belegt:** Backend-Tests und Integrationstests gegen Postgres (RLS, OAuth, MCP-Werkzeuge) laufen in GitHub Actions; ausführliche Fallstudie im Portfolio des Autors.
+
 „Küchenplaner" ist ein Arbeitstitel – der endgültige Projektname ist noch offen. Die App
 ist ein selbst gehosteter Küchenplaner für Haushalte: Vorrat, Rezepte,
 Wochenplan, Einkaufsliste und Supermarkt-Angebote an einem Ort – als Web-App (PWA), die
